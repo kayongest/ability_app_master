@@ -1,0 +1,13 @@
+# .htaccess
+RewriteEngine On
+
+# Ensure HTTP_HOST is set
+RewriteCond %{HTTP_HOST} !^$
+RewriteRule .* - [E=HTTP_HOST:%{HTTP_HOST}]
+
+# Ensure REQUEST_URI is set
+RewriteCond %{REQUEST_URI} !^$
+RewriteRule .* - [E=REQUEST_URI:%{REQUEST_URI}]
+
+# Ensure SERVER_PORT is set
+RewriteRule .* - [E=SERVER_PORT:%{SERVER_PORT}]

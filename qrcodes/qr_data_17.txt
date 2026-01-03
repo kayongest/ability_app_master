@@ -1,0 +1,1 @@
+{"id":17,"name":"PROCESSOR VX1000","serial":"PRO-82042442-983","location":"BK Arena","url":"http:\/\/127.0.0.1\/ability_app-master\/api\/items\/\/qr\/display.php?id=17","type":"equipment","timestamp":1767382071,"system":"aBility Manager"}

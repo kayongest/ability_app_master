@@ -1,0 +1,1 @@
+{"id":16,"name":"PROCESSOR VX1000","serial":"PRO-81392916-914-1767382014","location":"Masoro","url":"http:\/\/127.0.0.1\/ability_app-master\/api\/items\/\/qr\/display.php?id=16","type":"equipment","timestamp":1767382014,"system":"aBility Manager"}
